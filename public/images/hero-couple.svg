@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7ecd4"/>
+      <stop offset="45%" stop-color="#ebd5a7"/>
+      <stop offset="100%" stop-color="#c9a86b"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f0cd79" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1d3f2d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foliageL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f281b"/>
+      <stop offset="100%" stop-color="#275038"/>
+    </linearGradient>
+    <linearGradient id="ivorySilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcf8ee"/>
+      <stop offset="55%" stop-color="#eadbc0"/>
+      <stop offset="100%" stop-color="#c9ab78"/>
+    </linearGradient>
+    <linearGradient id="goldDupatta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7c66f"/>
+      <stop offset="50%" stop-color="#c7952d"/>
+      <stop offset="100%" stop-color="#8b6114"/>
+    </linearGradient>
+    <linearGradient id="skinWarm" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#c78d63"/>
+      <stop offset="60%" stop-color="#a86d48"/>
+      <stop offset="100%" stop-color="#7c4a2c"/>
+    </linearGradient>
+    <linearGradient id="skinBride" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#d7a078"/>
+      <stop offset="65%" stop-color="#b77d56"/>
+      <stop offset="100%" stop-color="#8e5a39"/>
+    </linearGradient>
+    <linearGradient id="forestVeil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#173828" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d2017" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="paperGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.17  0 0 0 0 0.08  0 0 0 0.08 0" in="noise" result="tinted"/>
+      <feBlend in="SourceGraphic" in2="tinted" mode="multiply"/>
+    </filter>
+    <filter id="wcEdge">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="3" result="turb"/>
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="14"/>
+    </filter>
+  </defs>
+
+  <!-- Painterly golden-hour backdrop -->
+  <rect width="900" height="1120" fill="url(#bgSky)"/>
+  <circle cx="450" cy="370" r="390" fill="url(#sunGlow)"/>
+
+  <!-- Heritage palace arch softly behind the couple -->
+  <g opacity="0.34" fill="#9c7944" filter="url(#wcEdge)">
+    <path d="M120,1120 L120,390 C120,250 265,205 450,120 C635,205 780,250 780,390 L780,1120 L705,1120 L705,425 C705,310 595,255 450,192 C305,255 195,310 195,425 L195,1120 Z"/>
+    <path d="M235,1120 L235,470 C235,368 330,320 450,272 C570,320 665,368 665,470 L665,1120 L632,1120 L632,482 C632,398 552,350 450,308 C348,350 268,398 268,482 L268,1120 Z" fill="#b48d4d"/>
+  </g>
+
+  <!-- Soft blurred botanical dark-green canopy framing -->
+  <g fill="url(#foliageL)" opacity="0.82" filter="url(#softBlur)">
+    <ellipse cx="95" cy="195" rx="180" ry="135"/>
+    <ellipse cx="220" cy="105" rx="165" ry="95"/>
+    <ellipse cx="805" cy="185" rx="195" ry="140"/>
+    <ellipse cx="670" cy="115" rx="150" ry="90"/>
+    <ellipse cx="55" cy="540" rx="135" ry="260"/>
+    <ellipse cx="845" cy="560" rx="145" ry="270"/>
+  </g>
+
+  <!-- Sharp expressive mango & ashoka leaves near edges -->
+  <g fill="#163826" opacity="0.9">
+    <path d="M12,180 Q95,120 185,165 Q105,215 12,180 Z"/>
+    <path d="M40,260 Q145,210 218,275 Q125,312 40,260 Z"/>
+    <path d="M10,360 Q110,335 162,405 Q78,420 10,360 Z"/>
+    <path d="M888,195 Q795,130 705,175 Q790,225 888,195 Z"/>
+    <path d="M865,285 Q755,225 690,295 Q780,330 865,285 Z"/>
+    <path d="M885,390 Q790,362 735,432 Q815,442 885,390 Z"/>
+  </g>
+  <g fill="#c9972e" opacity="0.7">
+    <circle cx="155" cy="240" r="10"/>
+    <circle cx="182" cy="260" r="6"/>
+    <circle cx="745" cy="245" r="9"/>
+    <circle cx="718" cy="272" r="5"/>
+  </g>
+
+  <!-- Hanging jasmine mogra garlands -->
+  <g opacity="0.88">
+    <path d="M225,85 Q240,230 228,385" stroke="#3c5e41" stroke-width="2" fill="none"/>
+    <path d="M675,85 Q660,230 672,385" stroke="#3c5e41" stroke-width="2" fill="none"/>
+    <g fill="#fcf7eb" stroke="#e4d6b5" stroke-width="0.8">
+      <circle cx="232" cy="128" r="6"/><circle cx="234" cy="162" r="7"/><circle cx="235" cy="196" r="6"/><circle cx="234" cy="230" r="7"/><circle cx="232" cy="264" r="6"/><circle cx="230" cy="298" r="7"/><circle cx="229" cy="332" r="6"/>
+      <circle cx="668" cy="128" r="6"/><circle cx="666" cy="162" r="7"/><circle cx="665" cy="196" r="6"/><circle cx="666" cy="230" r="7"/><circle cx="668" cy="264" r="6"/><circle cx="670" cy="298" r="7"/><circle cx="671" cy="332" r="6"/>
+    </g>
+    <g fill="#e0a72a">
+      <circle cx="229" cy="366" r="11"/>
+      <circle cx="229" cy="382" r="8"/>
+      <circle cx="671" cy="366" r="11"/>
+      <circle cx="671" cy="382" r="8"/>
+    </g>
+  </g>
+
+  <!-- Atmospheric floating bokeh lights -->
+  <g fill="#fff5d6" opacity="0.65" filter="url(#softBlur)">
+    <circle cx="315" cy="290" r="22"/>
+    <circle cx="590" cy="265" r="28"/>
+    <circle cx="455" cy="220" r="18"/>
+    <circle cx="365" cy="490" r="14"/>
+    <circle cx="560" cy="460" r="16"/>
+  </g>
+
+  <!-- GROOM (left, slightly taller, facing bride affectionately) -->
+  <g id="groom">
+    <!-- Sherwani shoulders & torso -->
+    <path d="M168,1120 L185,785 C195,690 250,625 322,598 L405,576 L455,612 L488,750 L472,1120 Z" fill="url(#ivorySilk)"/>
+    <!-- Subtle brocade texture lines on sherwani -->
+    <g stroke="#c6a15b" stroke-width="1.3" opacity="0.4" fill="none">
+      <path d="M322,608 Q336,750 326,1120"/>
+      <path d="M275,638 Q265,800 255,1120"/>
+      <path d="M385,612 Q405,780 398,1120"/>
+      <path d="M322,598 L405,576 L418,622 L338,638 Z"/>
+    </g>
+    <!-- Antique gold buttons -->
+    <g fill="#b98b29">
+      <circle cx="366" cy="662" r="5"/><circle cx="369" cy="698" r="5"/><circle cx="371" cy="734" r="5"/><circle cx="373" cy="770" r="5"/>
+    </g>
+    <!-- Forest green & gold pocket square / stole (dupatta) -->
+    <path d="M242,642 C258,720 315,785 452,852 L440,910 C300,842 230,765 212,676 Z" fill="#183a28" opacity="0.92"/>
+    <path d="M242,642 C258,720 315,785 452,852" stroke="#d9b252" stroke-width="5" fill="none"/>
+    <path d="M214,676 C230,765 300,842 440,910" stroke="#d9b252" stroke-width="4" fill="none"/>
+    <!-- Neck -->
+    <path d="M312,516 L316,608 L398,582 L386,506 Z" fill="url(#skinWarm)"/>
+    <!-- Face profile facing right -->
+    <path d="M312,412 C328,382 378,376 402,405 C418,426 420,460 426,480 C432,496 420,502 414,507 C416,518 411,528 403,534 C394,544 374,552 350,545 C322,535 300,502 302,456 C303,438 306,424 312,412 Z" fill="url(#skinWarm)"/>
+    <!-- Beard & hair silhouette -->
+    <path d="M294,458 C288,412 315,368 362,366 C394,364 416,384 414,405 C395,392 365,392 342,408 C328,420 326,450 324,470 C312,466 300,464 294,458 Z" fill="#1d1815"/>
+    <path d="M326,492 C336,522 365,536 396,530 C407,528 412,522 415,516 C410,536 390,552 360,550 C330,548 312,526 310,496 Z" fill="#231c18" opacity="0.86"/>
+    <!-- Royal ivory safa (turban) with gold trim & emerald kalgi -->
+    <path d="M276,435 C270,368 316,320 378,325 C418,329 440,356 436,388 C406,368 340,364 296,424 Z" fill="url(#ivorySilk)"/>
+    <path d="M280,418 C318,358 390,342 432,374" stroke="#c89a34" stroke-width="5" fill="none"/>
+    <path d="M288,392 C334,344 394,335 426,356" stroke="#c89a34" stroke-width="3" fill="none"/>
+    <circle cx="394" cy="368" r="10" fill="#1c4a32" stroke="#dfbe6c" stroke-width="2.5"/>
+    <path d="M394,358 Q402,332 420,322 Q408,342 400,360 Z" fill="#fcf7eb"/>
+    <!-- Gentle closed/smiling eye & brow -->
+    <path d="M376,454 Q392,447 405,453" stroke="#1d1713" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M382,469 Q393,475 403,468" stroke="#1d1713" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <!-- Soft smile -->
+    <path d="M395,512 Q405,516 411,511" stroke="#6d3a24" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- Layered pearl necklace -->
+    <path d="M306,612 Q368,690 434,625" stroke="#faf2de" stroke-width="5" fill="none" stroke-dasharray="6,3"/>
+    <path d="M294,626 Q368,722 444,642" stroke="#d9b252" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- BRIDE (right, slightly leaning in, luminous ivory & antique gold dupatta) -->
+  <g id="bride">
+    <!-- Flowy veil / dupatta behind head -->
+    <path d="M518,386 C590,375 676,450 718,625 C750,765 765,945 772,1120 L552,1120 L540,680 Z" fill="url(#goldDupatta)" opacity="0.92"/>
+    <!-- Sheer embroidered border shimmer -->
+    <path d="M522,390 C592,380 676,452 716,625" stroke="#f5dc93" stroke-width="7" fill="none"/>
+    <g fill="#f9e6ac" opacity="0.55">
+      <circle cx="622" cy="510" r="3"/><circle cx="655" cy="585" r="3"/><circle cx="688" cy="675" r="3"/>
+      <circle cx="615" cy="635" r="2.5"/><circle cx="645" cy="725" r="2.5"/><circle cx="672" cy="810" r="2.5"/>
+    </g>
+    <!-- Ivory silk lehenga blouse & drape -->
+    <path d="M442,1120 L458,765 C470,695 505,650 546,635 L622,638 C670,665 700,745 715,1120 Z" fill="url(#ivorySilk)"/>
+    <!-- Delicate dark-green & gold bridal border sash -->
+    <path d="M500,660 C542,742 588,815 685,895 L668,948 C565,865 512,782 478,698 Z" fill="#183a28" opacity="0.88"/>
+    <path d="M500,660 C542,742 588,815 685,895" stroke="#e2bd62" stroke-width="4" fill="none"/>
+    <!-- Neck -->
+    <path d="M522,550 L516,642 L592,642 L580,545 Z" fill="url(#skinBride)"/>
+    <!-- Antique gold choker & necklace -->
+    <path d="M514,598 Q552,616 588,595" stroke="#c8952a" stroke-width="8" fill="none"/>
+    <path d="M510,618 Q552,652 595,616" stroke="#e4c064" stroke-width="4" fill="none"/>
+    <circle cx="552" cy="622" r="5" fill="#1c4c33"/>
+    <!-- Dark hair & bun with jasmine gajra -->
+    <path d="M492,475 C495,412 548,386 594,405 C625,420 638,468 625,522 C608,505 595,482 582,462 C558,432 518,436 492,475 Z" fill="#191412"/>
+    <circle cx="628" cy="488" r="34" fill="#1a1412"/>
+    <!-- Jasmine mogra gajra garland around bun -->
+    <g fill="#fcf7eb" stroke="#e0cfa8" stroke-width="0.7">
+      <circle cx="614" cy="458" r="6"/><circle cx="627" cy="458" r="6"/><circle cx="640" cy="465" r="6"/>
+      <circle cx="649" cy="477" r="6"/><circle cx="652" cy="491" r="6"/><circle cx="648" cy="505" r="6"/>
+      <circle cx="638" cy="515" r="6"/><circle cx="625" cy="519" r="6"/>
+    </g>
+    <!-- Bride face profile facing left toward groom -->
+    <path d="M578,452 C562,425 516,422 496,448 C482,468 480,492 474,512 C470,524 479,530 484,534 C483,544 487,554 494,560 C504,572 522,578 545,570 C568,562 586,530 584,485 C583,472 582,460 578,452 Z" fill="url(#skinBride)"/>
+    <!-- Maang tikka -->
+    <path d="M518,434 L495,460" stroke="#e0ba5c" stroke-width="2.5"/>
+    <circle cx="494" cy="462" r="5" fill="#e0ba5c"/>
+    <circle cx="494" cy="462" r="2.2" fill="#1c4c33"/>
+    <!-- Bindi, graceful closed eyes, eyelashes, smile -->
+    <circle cx="494" cy="476" r="2.6" fill="#7c281e"/>
+    <path d="M524,486 Q508,479 494,484" stroke="#1d1612" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M518,500 Q506,506 496,499" stroke="#1d1612" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M498,538 Q490,543 485,538" stroke="#7d3625" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+    <!-- Jhumka earring & gold bangles -->
+    <circle cx="566" cy="516" r="6" fill="#d9b252"/>
+    <path d="M560,526 Q566,542 572,526 Z" fill="#c7952d"/>
+    <!-- Tender clasped hands at chest level -->
+    <g>
+      <path d="M425,795 Q456,772 482,796 Q470,828 438,830 Z" fill="url(#skinWarm)"/>
+      <path d="M452,790 Q478,768 504,792 Q492,824 460,825 Z" fill="url(#skinBride)"/>
+      <ellipse cx="498" cy="796" rx="14" ry="8" fill="none" stroke="#d9b252" stroke-width="4" transform="rotate(-18 498 796)"/>
+      <ellipse cx="508" cy="804" rx="14" ry="8" fill="none" stroke="#1b4b32" stroke-width="3.5" transform="rotate(-18 508 804)"/>
+    </g>
+  </g>
+
+  <!-- Floating marigold & jasmine petals inside portrait -->
+  <g opacity="0.82">
+    <ellipse cx="265" cy="495" rx="9" ry="5" fill="#e5a624" transform="rotate(-28 265 495)"/>
+    <ellipse cx="645" cy="365" rx="8" ry="4.5" fill="#fcf5e3" transform="rotate(35 645 365)"/>
+    <ellipse cx="545" cy="318" rx="7" ry="4" fill="#d9971e" transform="rotate(-15 545 318)"/>
+    <ellipse cx="328" cy="740" rx="8" ry="4.5" fill="#f7eed8" transform="rotate(42 328 740)"/>
+    <ellipse cx="628" cy="765" rx="9" ry="4.5" fill="#e1a324" transform="rotate(-40 628 765)"/>
+  </g>
+
+  <!-- Subtle dark-green cinematic bottom fade -->
+  <rect y="740" width="900" height="380" fill="url(#forestVeil)"/>
+  <!-- Cold-press paper grain over entire artwork -->
+  <rect width="900" height="1120" fill="transparent" filter="url(#paperGrain)"/>
+</svg>

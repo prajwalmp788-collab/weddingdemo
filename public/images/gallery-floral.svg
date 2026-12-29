@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="linen" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#fdfaf2"/>
+      <stop offset="100%" stop-color="#eadbc0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#linen)"/>
+  <!-- Soft silk fold shadows -->
+  <path d="M0,190 Q240,260 520,160 T800,220 L800,0 L0,0 Z" fill="#e5d3b0" opacity="0.45"/>
+  <path d="M0,620 Q280,560 580,680 T800,600 L800,800 L0,800 Z" fill="#e2cea7" opacity="0.45"/>
+  <!-- Fresh dark green botanical stem arc -->
+  <path d="M115,610 Q235,280 585,175" stroke="#1d442e" stroke-width="5" fill="none"/>
+  <g fill="#214c33">
+    <path d="M180,455 Q125,405 140,340 Q195,380 180,455 Z"/>
+    <path d="M250,360 Q200,295 230,235 Q275,290 250,360 Z"/>
+    <path d="M350,275 Q325,205 370,155 Q395,220 350,275 Z"/>
+    <path d="M475,215 Q485,145 545,120 Q535,190 475,215 Z"/>
+    <path d="M210,490 Q275,465 320,505 Q265,535 210,490 Z"/>
+    <path d="M300,385 Q370,355 415,395 Q360,425 300,385 Z"/>
+  </g>
+  <!-- White jasmine mogra garland wreath -->
+  <g fill="#fcf8ef" stroke="#dfd0ae" stroke-width="1.2">
+    <circle cx="290" cy="490" r="20"/><circle cx="332" cy="450" r="19"/><circle cx="385" cy="428" r="20"/>
+    <circle cx="440" cy="430" r="19"/><circle cx="490" cy="455" r="20"/><circle cx="526" cy="500" r="19"/>
+    <circle cx="542" cy="552" r="18"/><circle cx="525" cy="606" r="19"/><circle cx="478" cy="645" r="18"/>
+  </g>
+  <!-- Antique gold kundan heirloom earrings -->
+  <g transform="translate(415,535)">
+    <circle r="34" fill="none" stroke="#c38f25" stroke-width="8"/>
+    <circle r="20" fill="#1b4830" stroke="#e0bc5d" stroke-width="3"/>
+    <path d="M-30,36 Q0,88 30,36 Z" fill="#c7952d" stroke="#8d6211" stroke-width="2"/>
+    <g fill="#faf4e6">
+      <circle cx="-22" cy="70" r="4"/><circle cx="-11" cy="76" r="4"/><circle cx="0" cy="78" r="4"/><circle cx="11" cy="76" r="4"/><circle cx="22" cy="70" r="4"/>
+    </g>
+  </g>
+  <!-- Warm marigold blossoms -->
+  <g fill="#dfa020">
+    <circle cx="620" cy="300" r="32"/><circle cx="660" cy="355" r="24"/>
+    <circle cx="180" cy="610" r="26"/>
+  </g>
+  <g fill="#f6c74f">
+    <circle cx="620" cy="300" r="18"/><circle cx="660" cy="355" r="13"/><circle cx="180" cy="610" r="14"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680">
+  <defs>
+    <linearGradient id="twilight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f251b"/>
+      <stop offset="52%" stop-color="#1b3f2e"/>
+      <stop offset="100%" stop-color="#2c4430"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffeab0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#d99f2b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1b3f2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="680" fill="url(#twilight)"/>
+  <!-- Glowing lake horizon -->
+  <rect y="435" width="1000" height="245" fill="#0d1e16" opacity="0.65"/>
+  <!-- Soft palace skyline across Lake Pichola -->
+  <path d="M0,435 L95,435 L95,380 L130,350 L165,380 L165,435 L260,435 L260,360 C275,325 320,325 335,360 L335,435 L430,435 L430,375 L465,335 L500,375 L500,435 L620,435 L620,350 C640,310 685,310 705,350 L705,435 L825,435 L825,385 L865,355 L905,385 L905,435 L1000,435 Z" fill="#132c20"/>
+  <!-- Lantern glow halos -->
+  <circle cx="195" cy="195" r="140" fill="url(#lanternGlow)"/>
+  <circle cx="500" cy="165" r="165" fill="url(#lanternGlow)"/>
+  <circle cx="805" cy="205" r="140" fill="url(#lanternGlow)"/>
+  <!-- Hanging fairy string curves -->
+  <path d="M0,75 Q250,155 500,95 T1000,85" stroke="#c89a3c" stroke-width="2" fill="none" opacity="0.7"/>
+  <!-- Brass lanterns -->
+  <g stroke="#d6aa4e" stroke-width="2.5">
+    <line x1="195" y1="0" x2="195" y2="165"/>
+    <line x1="500" y1="0" x2="500" y2="132"/>
+    <line x1="805" y1="0" x2="805" y2="175"/>
+  </g>
+  <g>
+    <rect x="172" y="165" width="46" height="62" rx="14" fill="#f7da84" stroke="#9e6d16" stroke-width="4"/>
+    <rect x="472" y="132" width="56" height="74" rx="16" fill="#ffebb0" stroke="#9e6d16" stroke-width="4.5"/>
+    <rect x="782" y="175" width="46" height="62" rx="14" fill="#f7da84" stroke="#9e6d16" stroke-width="4"/>
+  </g>
+  <!-- Water shimmer reflections -->
+  <g fill="#f0c869" opacity="0.45">
+    <rect x="155" y="472" width="82" height="5" rx="3"/>
+    <rect x="442" y="468" width="118" height="6" rx="3"/>
+    <rect x="462" y="498" width="76" height="4" rx="2"/>
+    <rect x="765" y="482" width="80" height="5" rx="3"/>
+    <rect x="425" y="542" width="150" height="4" rx="2"/>
+  </g>
+</svg>

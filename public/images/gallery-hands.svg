@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#fcf7ec"/>
+      <stop offset="65%" stop-color="#eddcb8"/>
+      <stop offset="100%" stop-color="#d2b682"/>
+    </radialGradient>
+    <linearGradient id="hennaHand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99068"/>
+      <stop offset="100%" stop-color="#8b5533"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <!-- Soft botanical mandala watermark -->
+  <g transform="translate(400,400)" fill="none" stroke="#183a28" opacity="0.14" stroke-width="2">
+    <circle r="310"/>
+    <circle r="275" stroke-dasharray="6,10"/>
+    <circle r="215"/>
+    <circle r="140"/>
+  </g>
+  <!-- Left & right henna palms stylized fine-art composition -->
+  <g transform="translate(220,445) rotate(-14)">
+    <path d="M-75,260 L-82,35 C-82,-45 -50,-75 -20,-65 L-16,-195 C-16,-215 10,-215 10,-195 L12,-70 L18,-235 C18,-258 46,-258 46,-235 L46,-65 L54,-218 C54,-240 82,-240 82,-218 L78,-42 L95,-160 C98,-182 124,-175 118,-152 L98,42 C92,115 70,175 56,260 Z" fill="url(#hennaHand)"/>
+    <!-- Delicate dark brown henna mandala -->
+    <circle cx="8" cy="30" r="34" fill="none" stroke="#472011" stroke-width="2.5"/>
+    <circle cx="8" cy="30" r="18" fill="none" stroke="#472011" stroke-width="2"/>
+    <circle cx="8" cy="30" r="6" fill="#472011"/>
+    <path d="M-26,30 Q8,-10 42,30 Q8,70 -26,30 Z" fill="none" stroke="#472011" stroke-width="1.8"/>
+    <!-- Gold bangles at wrist -->
+    <rect x="-80" y="168" width="144" height="14" rx="7" fill="#c9952a"/>
+    <rect x="-78" y="188" width="140" height="10" rx="5" fill="#183a28"/>
+    <rect x="-76" y="204" width="136" height="14" rx="7" fill="#e1b95a"/>
+  </g>
+  <g transform="translate(565,455) rotate(14) scale(-1,1)">
+    <path d="M-75,260 L-82,35 C-82,-45 -50,-75 -20,-65 L-16,-195 C-16,-215 10,-215 10,-195 L12,-70 L18,-235 C18,-258 46,-258 46,-235 L46,-65 L54,-218 C54,-240 82,-240 82,-218 L78,-42 L95,-160 C98,-182 124,-175 118,-152 L98,42 C92,115 70,175 56,260 Z" fill="url(#hennaHand)"/>
+    <circle cx="8" cy="30" r="34" fill="none" stroke="#472011" stroke-width="2.5"/>
+    <circle cx="8" cy="30" r="18" fill="none" stroke="#472011" stroke-width="2"/>
+    <circle cx="8" cy="30" r="6" fill="#472011"/>
+    <rect x="-80" y="168" width="144" height="14" rx="7" fill="#c9952a"/>
+    <rect x="-78" y="188" width="140" height="10" rx="5" fill="#183a28"/>
+    <rect x="-76" y="204" width="136" height="14" rx="7" fill="#e1b95a"/>
+  </g>
+  <!-- Scattered jasmine buds and marigold petals -->
+  <g fill="#fcf7eb" stroke="#d9c89f" stroke-width="1">
+    <circle cx="120" cy="150" r="10"/><circle cx="680" cy="175" r="12"/><circle cx="400" cy="135" r="9"/>
+  </g>
+  <g fill="#dba124" opacity="0.85">
+    <ellipse cx="148" cy="680" rx="14" ry="8" transform="rotate(-30 148 680)"/>
+    <ellipse cx="660" cy="660" rx="14" ry="8" transform="rotate(24 660 660)"/>
+  </g>
+</svg>

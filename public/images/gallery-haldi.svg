@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <radialGradient id="haldiBg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#fff8dd"/>
+      <stop offset="52%" stop-color="#f5d57d"/>
+      <stop offset="100%" stop-color="#d2961c"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4d47e"/>
+      <stop offset="48%" stop-color="#c38a1e"/>
+      <stop offset="100%" stop-color="#7c520d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#haldiBg)"/>
+  <!-- Organic cream watercolor pool -->
+  <ellipse cx="400" cy="540" rx="340" ry="300" fill="#fbf3dc" opacity="0.62"/>
+  <!-- Mango leaves fan behind brass urli bowl -->
+  <g fill="#1b432c" opacity="0.9">
+    <path d="M400,660 Q250,480 185,340 Q290,415 400,660 Z"/>
+    <path d="M400,660 Q310,430 285,255 Q365,380 400,660 Z"/>
+    <path d="M400,660 Q490,430 515,255 Q435,380 400,660 Z"/>
+    <path d="M400,660 Q550,480 615,340 Q510,415 400,660 Z"/>
+  </g>
+  <!-- Brass Haldi Urli Bowl -->
+  <ellipse cx="400" cy="705" rx="220" ry="52" fill="#8f6315"/>
+  <path d="M180,705 C188,835 280,875 400,875 C520,875 612,835 620,705 Z" fill="url(#brass)"/>
+  <ellipse cx="400" cy="705" rx="205" ry="42" fill="#d99a1e"/>
+  <!-- Mound of radiant golden turmeric paste -->
+  <ellipse cx="400" cy="698" rx="145" ry="32" fill="#e8ab1e"/>
+  <!-- Marigold garlands cascading from top -->
+  <g stroke="#294c33" stroke-width="2" fill="none">
+    <path d="M130,0 L130,290"/><path d="M235,0 L235,195"/><path d="M565,0 L565,195"/><path d="M670,0 L670,290"/>
+  </g>
+  <g fill="#e39c16">
+    <circle cx="130" cy="75" r="20"/><circle cx="130" cy="120" r="22"/><circle cx="130" cy="168" r="20"/><circle cx="130" cy="215" r="22"/><circle cx="130" cy="260" r="20"/>
+    <circle cx="235" cy="65" r="19"/><circle cx="235" cy="112" r="21"/><circle cx="235" cy="160" r="19"/>
+    <circle cx="565" cy="65" r="19"/><circle cx="565" cy="112" r="21"/><circle cx="565" cy="160" r="19"/>
+    <circle cx="670" cy="75" r="20"/><circle cx="670" cy="120" r="22"/><circle cx="670" cy="168" r="20"/><circle cx="670" cy="215" r="22"/><circle cx="670" cy="260" r="20"/>
+  </g>
+  <g fill="#f7c847">
+    <circle cx="130" cy="120" r="11"/><circle cx="130" cy="215" r="11"/><circle cx="235" cy="112" r="10"/>
+    <circle cx="565" cy="112" r="10"/><circle cx="670" cy="120" r="11"/><circle cx="670" cy="215" r="11"/>
+  </g>
+  <!-- Floating marigold flowers & petals -->
+  <g fill="#df9b14">
+    <circle cx="290" cy="692" r="18"/><circle cx="508" cy="695" r="20"/><circle cx="345" cy="712" r="14"/><circle cx="452" cy="716" r="15"/>
+  </g>
+  <g fill="#fcf6e6">
+    <circle cx="318" cy="686" r="8"/><circle cx="480" cy="688" r="9"/><circle cx="400" cy="680" r="10"/>
+  </g>
+  <ellipse cx="265" cy="430" rx="12" ry="6" fill="#d98b14" transform="rotate(-35 265 430)"/>
+  <ellipse cx="535" cy="410" rx="13" ry="6" fill="#f2b82a" transform="rotate(28 535 410)"/>
+  <ellipse cx="385" cy="360" rx="10" ry="5" fill="#d98b14" transform="rotate(14 385 360)"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" width="800" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7ebd0"/>
+      <stop offset="55%" stop-color="#e8c882"/>
+      <stop offset="100%" stop-color="#b98a3f"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd4aa"/>
+      <stop offset="100%" stop-color="#a87c45"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#fff9e8"/>
+      <stop offset="60%" stop-color="#f4cb6a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e8c882" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1080" fill="url(#sky)"/>
+  <circle cx="400" cy="495" r="290" fill="url(#sun)"/>
+  <!-- Distant lake & reflection -->
+  <rect y="640" width="800" height="440" fill="#c79e5e" opacity="0.55"/>
+  <rect y="690" width="800" height="390" fill="#183a28" opacity="0.28"/>
+  <g fill="#f9e6b2" opacity="0.45">
+    <rect x="330" y="695" width="140" height="4" rx="2"/>
+    <rect x="295" y="725" width="210" height="5" rx="2"/>
+    <rect x="315" y="758" width="170" height="3" rx="2"/>
+    <rect x="275" y="792" width="250" height="4" rx="2"/>
+  </g>
+  <!-- Outer sandstone Rajasthani scalloped arch -->
+  <path d="M0,0 L800,0 L800,1080 L675,1080 L675,470 C675,345 585,290 500,255 C455,236 420,205 400,165 C380,205 345,236 300,255 C215,290 125,345 125,470 L125,1080 L0,1080 Z" fill="url(#stone)"/>
+  <path d="M125,1080 L125,470 C125,345 215,290 300,255 C345,236 380,205 400,165 C420,205 455,236 500,255 C585,290 675,345 675,470 L675,1080" fill="none" stroke="#805825" stroke-width="5"/>
+  <path d="M148,1080 L148,476 C148,365 232,312 312,278 C354,260 385,232 400,200 C415,232 446,260 488,278 C568,312 652,365 652,476 L652,1080" fill="none" stroke="#f7e8c4" stroke-width="2" opacity="0.65"/>
+  <!-- Courtyard pillars -->
+  <rect x="65" y="180" width="24" height="900" fill="#9a6f39" opacity="0.45"/>
+  <rect x="711" y="180" width="24" height="900" fill="#9a6f39" opacity="0.45"/>
+  <!-- Couple silhouettes walking hand in hand beneath the arch -->
+  <g fill="#2b2117" opacity="0.88">
+    <!-- Groom -->
+    <circle cx="358" cy="605" r="24"/>
+    <path d="M324,648 C326,635 342,628 358,628 C374,628 390,635 392,650 L398,815 L318,815 Z"/>
+    <path d="M328,815 L344,920 L360,920 L358,815 Z"/>
+    <path d="M362,815 L368,920 L384,920 L388,815 Z"/>
+    <!-- Bride -->
+    <circle cx="436" cy="626" r="21"/>
+    <path d="M408,660 C416,648 456,648 462,662 L496,918 L378,918 Z"/>
+    <!-- Joined hands -->
+    <path d="M388,735 Q404,748 416,736" stroke="#2b2117" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Hanging warm marigold garlands -->
+  <path d="M135,280 Q400,385 665,280" stroke="#183a28" stroke-width="4" fill="none"/>
+  <g fill="#dca126">
+    <circle cx="205" cy="312" r="10"/><circle cx="255" cy="326" r="12"/><circle cx="310" cy="335" r="11"/>
+    <circle cx="365" cy="340" r="12"/><circle cx="400" cy="341" r="13"/><circle cx="435" cy="340" r="12"/>
+    <circle cx="490" cy="335" r="11"/><circle cx="545" cy="326" r="12"/><circle cx="595" cy="312" r="10"/>
+  </g>
+  <!-- Ground marble reflection edge -->
+  <rect y="918" width="800" height="162" fill="#e6cfa0" opacity="0.72"/>
+  <line x1="125" y1="918" x2="675" y2="918" stroke="#9e743b" stroke-width="2" opacity="0.5"/>
+</svg>
